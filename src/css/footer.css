@@ -23,6 +23,7 @@
 .footer-item:hover,
 .footer-item:focus {
   background-color: #fbfbfb;
+  color: #1b414b;
 }
 .footer-title {
   line-height: 1;

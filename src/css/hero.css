@@ -24,5 +24,6 @@
 }
 .hero-button:hover,
 .hero-button:focus {
-  background: #fbfbfb;
+  background-color: #fbfbfb;
+  color: #1b414b;
 }
