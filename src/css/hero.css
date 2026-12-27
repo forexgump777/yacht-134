@@ -1,1 +1,24 @@
 /* Сюди додавай стилі частинки Hero */
+.hero {
+}
+.hero-title {
+  font-weight: 500;
+  font-size: 80px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.hero-text {
+  font-weight: 300;
+  line-height: 1.4;
+  text-align: center;
+  color: #b4b7ba;
+}
+.hero-button {
+  background-color: #1b414b;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #fbfbfb;
+}
