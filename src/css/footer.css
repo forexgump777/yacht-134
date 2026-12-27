@@ -20,6 +20,10 @@
   text-transform: uppercase;
   color: #fbfbfb;
 }
+.footer-item:hover,
+.footer-item:focus {
+  background-color: #fbfbfb;
+}
 .footer-title {
   line-height: 1;
   letter-spacing: -0.02em;

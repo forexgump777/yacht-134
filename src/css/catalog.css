@@ -57,5 +57,11 @@
   font-size: 18px;
   line-height: 1.1;
   letter-spacing: -0.02em;
+  background-color: (251, 251, 251, 0.35);
   color: #fbfbfb;
+}
+.catalog-button:hover,
+.catalog-button:focus {
+  background-color: #fbfbfb;
+  color: #1b414b;
 }

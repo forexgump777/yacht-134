@@ -22,3 +22,7 @@
   letter-spacing: -0.02em;
   color: #fbfbfb;
 }
+.hero-button:hover,
+.hero-button:focus {
+  background: #fbfbfb;
+}
