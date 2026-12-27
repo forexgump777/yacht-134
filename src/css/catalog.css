@@ -1,69 +1,61 @@
 /* Сюди додавай стилі частинки Catalog */
 .catalog {
-font-weight: 500;
-font-size: 48px;
-line-height: 1;
-letter-spacing: -0.02em;
-text-align: center;
 }
 .catalog-title {
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-align: center;
 }
 .catalog-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+  padding: 16px;
+  border-radius: 24px;
+  background-color: #fbfbfb;
 }
-.catalog-item {
-    
+.catalog-images {
+  border-radius: 24px;
 }
-.catalog-img {
-border-radius: 24px;
-width: 345px;
-height: 268px;
+.catalog-info {
 }
-.catalog-item-title {
-font-size: 16px;
-line-height: 1.2;
-letter-spacing: -0.04em;
-text-transform: uppercase;
-color: #1b414b;
+.catalog-name {
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #1b414b;
 }
-.catalog-item-list {
-    
+.catalog-category {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #989899;
 }
-.catalog-item-list-item {
-font-weight: 400;
-font-size: 14px;
-line-height: 1.18;
-letter-spacing: 0.03em;
-text-transform: uppercase;
-color: #989899;
-
+.catalog-specs {
 }
-.catalog-item-subtitle {
-font-weight: 400;
-font-size: 13px;
-line-height: 1.18;
-letter-spacing: 0.03em;
-text-transform: uppercase;
-color: #989899;
+.catalog-specs-item {
 }
-.catalog-item-subtitle-item {
-font-weight: 400;
-font-size: 14px;
-line-height: 1.18;
-letter-spacing: 0.03em;
-color: #040306;
+.catalog-label {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #989899;
 }
-.catalog-btn {
-font-weight: 500;
-font-size: 18px;
-line-height: 1.1;
-letter-spacing: -0.02em;
-color: #fbfbfb;
-border: 1px solid rgba(251, 251, 251, 0.35);
-border-radius: 15px;
-width: 179px;
-height: 52px;
-background: #0e1823;
+.catalog-value {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.18;
+  letter-spacing: 0.03em;
+  color: #040306;
+}
+.catalog-button {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #fbfbfb;
 }
